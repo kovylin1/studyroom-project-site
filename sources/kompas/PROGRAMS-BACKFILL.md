@@ -1,29 +1,29 @@
 # Добор программ агрегаторов
 
-Источники: `oxford-international`.
+Источники: `collab`.
 
 | Показатель | Значение |
 |---|---:|
-| sources | oxford-international |
-| rows | 1405 |
-| unmatched | 5 |
-| ambiguous | 21 |
-| levelFromSource | 4 |
+| sources | collab |
+| rows | 556 |
+| unmatched | 29 |
+| ambiguous | 0 |
+| levelFromSource | 0 |
 | levelFromSourceLevel | 0 |
 | levelFromTitle | 0 |
-| noLevel | 1 |
+| noLevel | 29 |
 | levelUnsupported | 0 |
 | duplicatesInSource | 0 |
-| created | 4 |
-| cardsTouched | 2 |
-| withDuration | 4 |
-| withUrl | 4 |
+| created | 0 |
+| cardsTouched | 0 |
+| withDuration | 0 |
+| withUrl | 0 |
 | urlShared | 0 |
 
 ## Не заведено
 
 | Причина | Штук |
 |---|---:|
-| `no-level` | 1 |
+| `no-level` | 29 |
 
 Подробности: `programs-backfill-cases.json`, откат: `programs-backfill-backup.json`.

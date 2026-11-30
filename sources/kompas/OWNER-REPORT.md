@@ -1,6 +1,6 @@
 # КОМПАС, сессия 1 — разметка и инвентаризация
 
-**Дата:** 2026-11-15  •  **Каталог:** 1076 вузов  •  **Сеть не использовалась**
+**Дата:** 2026-11-30  •  **Каталог:** 1076 вузов  •  **Сеть не использовалась**
 
 Живой каталог не изменён. Разметка лежит в рабочей копии `sources/kompas/catalog-work/`.
 
@@ -290,6 +290,7 @@
 | `rennes-school-of-business` | Rennes School of Business | France | 4 |
 | `skola-english-in-london` | Skola English in London | United Kingdom | 4 |
 | `the-university-of-winnipeg-collegiate` | The University of Winnipeg Collegiate | Canada | 4 |
+| `universal-higher-education-australia` | Universal Higher Education, Australia | Australia | 4 |
 | `universiti-kuala-lumpur` | Universiti Kuala Lumpur | Malaysia | 4 |
 | `university-of-eastern-finland` | University of Eastern Finland | Finland | 4 |
 | `university-of-tasmania-melbourne-campus` | University of Tasmania, Melbourne Campus | Australia | 4 |
@@ -308,7 +309,6 @@
 | `sunway-university` | Sunway University | Malaysia | 3 |
 | `taylor-s-university` | Taylor's University | Malaysia | 3 |
 | `the-hague-university-of-applied-science-foundation` | The Hague University of Applied Science - Foundation | Netherlands | 3 |
-| `universal-higher-education-australia` | Universal Higher Education, Australia | Australia | 3 |
 | `university-of-bristol-international-foundation` | University of Bristol International Foundation | United Kingdom | 3 |
 | `wycombe-abbey-international-school-bangkok` | Wycombe Abbey International School, Bangkok | Thailand | 3 |
 | `baltic-international-academy` | Baltic International Academy | Latvia | 2 |

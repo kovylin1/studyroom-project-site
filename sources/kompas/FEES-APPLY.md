@@ -1,29 +1,29 @@
 # Применение цен агрегаторов
 
-Источники: `oxford-international`.
+Источники: `collab`.
 
 | Показатель | Значение |
 |---|---:|
-| sources | oxford-international |
-| extracts | 40 |
-| linked | 24 |
-| candidates | 1248 |
+| sources | collab |
+| extracts | 41 |
+| linked | 41 |
+| candidates | 355 |
 | skippedCurrency | 0 |
 | skippedBucket | 0 |
-| skippedNoMatch | 25 |
-| skippedNoCard | 16 |
+| skippedNoMatch | 12 |
+| skippedNoCard | 0 |
 | skippedAudience | 0 |
-| skippedPartTime | 4 |
-| matchedByAward | 302 |
-| ambiguousMatch | 20 |
-| programsWritten | 1209 |
-| cardsTouched | 22 |
-| overwritten | 1201 |
+| skippedPartTime | 0 |
+| matchedByAward | 8 |
+| ambiguousMatch | 0 |
+| programsWritten | 355 |
+| cardsTouched | 17 |
+| overwritten | 355 |
 | ownCurrency | 0 |
-| variantPrograms | 19 |
-| variantSums | 38 |
+| variantPrograms | 0 |
+| variantSums | 0 |
 | foreignQuoteDemoted | 0 |
-| skippedPathwayFee | 108 |
+| skippedPathwayFee | 0 |
 | campusDemoted | 0 |
 | annualLooseWritten | 0 |
 
@@ -31,9 +31,6 @@
 
 | Причина | Штук |
 |---|---:|
-| `pathway-stage-fee` | 108 |
-| `match-ambiguous` | 20 |
-| `no-match` | 5 |
-| `part-time` | 4 |
+| `no-match` | 12 |
 
 Подробности: `fees-apply-cases.json`, откат: `fees-apply-backup.json`.
