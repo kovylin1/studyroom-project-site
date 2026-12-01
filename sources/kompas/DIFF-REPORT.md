@@ -1,6 +1,6 @@
 # КОМПАС — сессия 4: расхождения «каталог vs источник»
 
-**Дата:** 2026-11-30 · сети нет, каталог не тронут (только чтение).
+**Дата:** 2026-12-01 · сети нет, каталог не тронут (только чтение).
 
 ## Сводка
 
@@ -12,17 +12,17 @@
 | Сверить не с чем: источник за логином | 0 (QS, IAPro) |
 | Сверить не с чем: источник без программ | 16 (Navitas, CATS) |
 | Сверить не с чем: источник готов, выгрузки по вузу нет | 121 |
-| Программ в каталоге (сверенные вузы) | 114290 |
-| Программ у источников (объединение) | 79452 |
-| Совпало названий | 75914 (из них по написанию: 181) |
-| Есть в каталоге, нет у источника | 38376 |
-| Есть у источника, нет в каталоге | 3538 |
-| Цена расходится | 793 |
+| Программ в каталоге (сверенные вузы) | 114332 |
+| Программ у источников (объединение) | 79440 |
+| Совпало названий | 75863 (из них по написанию: 183) |
+| Есть в каталоге, нет у источника | 38469 |
+| Есть у источника, нет в каталоге | 3577 |
+| Цена расходится | 805 |
 | **Валюта расходится** | **2299** |
-| У источника цена есть, в каталоге нет | 204 |
+| У источника цена есть, в каталоге нет | 229 |
 | Кампусы источника, которых нет в карточке | 411 |
 
-Кейсов в панель: **1723** — kompas_no_extract 121, kompas_programs_missing 188, kompas_programs_extra 524, kompas_campus_missing 242, kompas_fee_currency 79, kompas_fee_absent 48, kompas_fee_mismatch 512, kompas_fee_mismatch_rest 8, kompas_source_empty 1.
+Кейсов в панель: **1746** — kompas_no_extract 121, kompas_programs_missing 192, kompas_programs_extra 524, kompas_campus_missing 242, kompas_fee_currency 79, kompas_fee_absent 55, kompas_fee_mismatch 524, kompas_fee_mismatch_rest 8, kompas_source_empty 1.
 
 Потолок поштучных кейсов на вуз — 20; остаток сведён в кейс `kompas_fee_mismatch_rest`, полный список расхождений — в `diff-report.json` (ничего не срезано молча).
 
@@ -62,13 +62,13 @@
 | Heriot-Watt University Malaysia (`heriot-watt-malaysia`) | qs+edvoy | 110 | 40 | 36 | 74 | 4 | 0 | 35 |
 | Fairleigh Dickinson University, Vancouver (`fairleigh-dickinson-university-vancouver`) | edvoy | 231 | 19 | 19 | 212 | 0 | 0 | 19 |
 | Seneca Polytechnic (`seneca`) | qs+edvoy | 357 | 218 | 88 | 269 | 130 | 0 | 0 |
-| University of Brighton (`brighton`) | kaplan+qs+edvoy | 783 | 398 | 398 | 385 | 0 | 0 | 0 |
+| University of Brighton (`brighton`) | kaplan+qs+edvoy | 783 | 400 | 398 | 385 | 2 | 0 | 0 |
 | Abu Dhabi University (`abu-dhabi-university`) | direct+qs | 111 | 30 | 30 | 81 | 0 | 0 | 30 |
-| Arizona State University (`arizona-state`) | kaplan+qs+edvoy | 992 | 772 | 734 | 258 | 38 | 6 | 6 |
+| Arizona State University (`arizona-state`) | kaplan+qs+edvoy | 992 | 771 | 734 | 258 | 37 | 6 | 6 |
 | Rochester Institute of Technology — Dubai (`rit-dubai`) | qs | 191 | 21 | 20 | 171 | 1 | 0 | 20 |
 | Arden University (`arden`) | qs+edvoy | 122 | 27 | 27 | 95 | 0 | 0 | 27 |
 | Coventry University (`coventry`) | qs+edvoy | 916 | 889 | 870 | 46 | 19 | 99 | 0 |
-| University of Liverpool (`liverpool`) | kaplan+qs+edvoy | 1054 | 775 | 739 | 315 | 36 | 1 | 0 |
+| University of Liverpool (`liverpool`) | kaplan+qs+edvoy | 1054 | 774 | 738 | 316 | 36 | 1 | 0 |
 | University of Lancashire (`university-of-lancashire`) | edvoy | 675 | 329 | 328 | 347 | 1 | 2 | 0 |
 
 ## Расхождение валюты (недостоверность на сайте)

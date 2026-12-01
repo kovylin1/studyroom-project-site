@@ -1,29 +1,29 @@
 # Добор программ агрегаторов
 
-Источники: `collab`.
+Источники: `kaplan`.
 
 | Показатель | Значение |
 |---|---:|
-| sources | collab |
-| rows | 556 |
-| unmatched | 29 |
-| ambiguous | 0 |
-| levelFromSource | 0 |
-| levelFromSourceLevel | 0 |
-| levelFromTitle | 0 |
-| noLevel | 29 |
+| sources | kaplan |
+| rows | 4746 |
+| unmatched | 45 |
+| ambiguous | 1 |
+| levelFromSource | 34 |
+| levelFromSourceLevel | 5 |
+| levelFromTitle | 3 |
+| noLevel | 3 |
 | levelUnsupported | 0 |
 | duplicatesInSource | 0 |
-| created | 0 |
-| cardsTouched | 0 |
-| withDuration | 0 |
-| withUrl | 0 |
-| urlShared | 0 |
+| created | 42 |
+| cardsTouched | 9 |
+| withDuration | 42 |
+| withUrl | 21 |
+| urlShared | 19 |
 
 ## Не заведено
 
 | Причина | Штук |
 |---|---:|
-| `no-level` | 29 |
+| `no-level` | 3 |
 
 Подробности: `programs-backfill-cases.json`, откат: `programs-backfill-backup.json`.

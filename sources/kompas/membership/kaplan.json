@@ -3,7 +3,7 @@
     "aggregator": "kaplan",
     "label": "Kaplan Pathways",
     "source": "https://www.kaplanpathways.com/degree-finder/",
-    "collectedAt": "2026-11-01T09:50:51.467Z",
+    "collectedAt": "2026-12-01T20:02:46.416Z",
     "rule": "all",
     "access": "public",
     "notes": [
@@ -14,18 +14,18 @@
       "Заявленные без программ — подготовительные колледжи и вузы без степеней в finder; карточек не заводим."
     ],
     "counts": {
-      "institutions": 63,
-      "universities": 49,
+      "institutions": 70,
+      "universities": 56,
       "colleges": 14,
       "withPrograms": 38,
-      "declaredWithoutPrograms": 25,
-      "sourcePrograms": 4744,
+      "declaredWithoutPrograms": 32,
+      "sourcePrograms": 4758,
       "matched": 37,
       "unmatched": 1,
       "catalogCards": 23,
-      "programs": 4742,
-      "withPrice": 4734,
-      "duplicatesDropped": 2,
+      "programs": 4754,
+      "withPrice": 4746,
+      "duplicatesDropped": 4,
       "staleExtracts": 0
     }
   },
@@ -44,7 +44,7 @@
         "Pace University, Westchester",
         "Pace University, New York"
       ],
-      "programs": 140
+      "programs": 139
     },
     {
       "slug": "arizona-state",
@@ -56,7 +56,7 @@
         "Arizona State University, Mesa City Center",
         "Arizona State University, California Center"
       ],
-      "programs": 745
+      "programs": 744
     },
     {
       "slug": "simmons",
@@ -65,7 +65,7 @@
         "Simmons University, Eric Carle Museum of Picture Book Art",
         "Simmons University, SLIS West Campus"
       ],
-      "programs": 92
+      "programs": 93
     },
     {
       "slug": "uconn",
@@ -84,7 +84,7 @@
         "University of Alberta, North Campus",
         "University of Alberta, Augustana Campus"
       ],
-      "programs": 120
+      "programs": 119
     }
   ],
   "matched": [
@@ -92,31 +92,31 @@
       "from": "University of Liverpool",
       "to": "liverpool",
       "method": "as-is/exact-name",
-      "programs": 264
+      "programs": 263
     },
     {
       "from": "University of Glasgow",
       "to": "glasgow",
       "method": "as-is/exact-name",
-      "programs": 225
+      "programs": 232
     },
     {
       "from": "Bournemouth University",
       "to": "bournemouth",
       "method": "as-is/exact-name",
-      "programs": 130
+      "programs": 131
     },
     {
       "from": "University of Brighton",
       "to": "brighton",
       "method": "as-is/exact-name",
-      "programs": 162
+      "programs": 164
     },
     {
       "from": "City St George's, University of London",
       "to": "city-london",
       "method": "as-is/exact-name",
-      "programs": 168
+      "programs": 166
     },
     {
       "from": "Cranfield University",
@@ -135,7 +135,7 @@
       "to": "uwe-bristol",
       "method": "manual",
       "reason": "хвост «Bristol» ловит Бристольский университет; это UWE",
-      "programs": 120
+      "programs": 123
     },
     {
       "from": "University of Westminster",
@@ -147,19 +147,19 @@
       "from": "University of York",
       "to": "york",
       "method": "as-is/exact-name",
-      "programs": 340
+      "programs": 341
     },
     {
       "from": "University of Birmingham",
       "to": "birmingham",
       "method": "as-is/exact-name",
-      "programs": 317
+      "programs": 306
     },
     {
       "from": "University of Nottingham",
       "to": "nottingham",
       "method": "as-is/exact-name",
-      "programs": 267
+      "programs": 253
     },
     {
       "from": "University of Essex",
@@ -171,13 +171,13 @@
       "from": "Pace University, Westchester",
       "to": "pace",
       "method": "as-is/exact-name",
-      "programs": 41
+      "programs": 40
     },
     {
       "from": "Pace University, New York",
       "to": "pace",
       "method": "as-is+strip-campus/exact-name",
-      "programs": 99
+      "programs": 100
     },
     {
       "from": "Arizona State University, Tempe Campus",
@@ -207,25 +207,25 @@
       "from": "University of Bristol",
       "to": "bristol",
       "method": "as-is/exact-name",
-      "programs": 204
+      "programs": 205
     },
     {
       "from": "Queen Mary University of London",
       "to": "queen-mary-london",
       "method": "as-is/exact-name",
-      "programs": 182
+      "programs": 209
     },
     {
       "from": "Simmons University",
       "to": "simmons",
       "method": "as-is/exact-name",
-      "programs": 80
+      "programs": 81
     },
     {
       "from": "University of Connecticut, Storrs Campus",
       "to": "uconn",
       "method": "as-is/exact-name",
-      "programs": 113
+      "programs": 114
     },
     {
       "from": "University of Connecticut, Avery Point Campus",
@@ -243,7 +243,7 @@
       "from": "University of Connecticut, Stamford Campus",
       "to": "uconn",
       "method": "as-is/exact-name",
-      "programs": 24
+      "programs": 23
     },
     {
       "from": "University of Connecticut, Waterbury Campus",
@@ -280,7 +280,7 @@
       "from": "University of Alberta, North Campus",
       "to": "alberta",
       "method": "as-is/exact-name",
-      "programs": 107
+      "programs": 106
     },
     {
       "from": "University of Alberta, Augustana Campus",
@@ -450,6 +450,41 @@
       "name": "MPP BUINTCOL PSE UNIVERSITY",
       "type": "university",
       "country": "GBR"
+    },
+    {
+      "name": "Northeastern University, Arlington",
+      "type": "university",
+      "country": "USA"
+    },
+    {
+      "name": "Northeastern University, Charlotte",
+      "type": "university",
+      "country": "USA"
+    },
+    {
+      "name": "Northeastern University, Miami",
+      "type": "university",
+      "country": "USA"
+    },
+    {
+      "name": "Northeastern University, Oakland",
+      "type": "university",
+      "country": "USA"
+    },
+    {
+      "name": "Northeastern University, Portland",
+      "type": "university",
+      "country": "USA"
+    },
+    {
+      "name": "Northeastern University, Toronto",
+      "type": "university",
+      "country": "USA"
+    },
+    {
+      "name": "Northeastern University, Vancouver",
+      "type": "university",
+      "country": "USA"
     }
   ],
   "staleExtracts": []
