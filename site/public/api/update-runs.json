@@ -2,8 +2,8 @@
   "qahe": {
     "aggregator": "qahe",
     "kind": "kompas",
-    "startedAt": "2026-11-06T10:00:54.700Z",
-    "applied": true,
+    "startedAt": "2026-12-06T11:02:15.115Z",
+    "applied": false,
     "dryRun": false,
     "steps": [
       {
@@ -27,28 +27,19 @@
       {
         "name": "сравнение копии с каталогом",
         "ok": true,
-        "detail": "свои карточки 6, изменились 2 (0.2% каталога)"
+        "detail": "свои карточки 6, изменились 0 (0.0% каталога)"
       },
       {
-        "name": "порог изменения",
+        "name": "перенос",
         "ok": true,
-        "detail": "0.2% ≤ 5%"
-      },
-      {
-        "name": "перенос в каталог",
-        "ok": true,
-        "detail": "карточек 2"
-      },
-      {
-        "name": "гейт каталога",
-        "ok": true
+        "detail": "менять нечего"
       }
     ],
-    "changedCards": 2,
+    "changedCards": 0,
     "ownCards": 6,
     "error": null,
     "hold": null,
-    "finishedAt": "2026-11-06T10:03:06.343Z"
+    "finishedAt": "2026-12-06T11:04:29.137Z"
   },
   "iapro": {
     "aggregator": "iapro",

@@ -1,27 +1,27 @@
 # Применение цен агрегаторов
 
-Источники: `kaplan`.
+Источники: `qahe`.
 
 | Показатель | Значение |
 |---|---:|
-| sources | kaplan |
-| extracts | 23 |
-| linked | 23 |
-| candidates | 4697 |
+| sources | qahe |
+| extracts | 4 |
+| linked | 4 |
+| candidates | 80 |
 | skippedCurrency | 0 |
 | skippedBucket | 0 |
-| skippedNoMatch | 49 |
+| skippedNoMatch | 1 |
 | skippedNoCard | 0 |
-| skippedAudience | 0 |
+| skippedAudience | 19 |
 | skippedPartTime | 0 |
-| matchedByAward | 5 |
+| matchedByAward | 0 |
 | ambiguousMatch | 1 |
-| programsWritten | 4527 |
-| cardsTouched | 23 |
-| overwritten | 4509 |
+| programsWritten | 63 |
+| cardsTouched | 2 |
+| overwritten | 63 |
 | ownCurrency | 0 |
-| variantPrograms | 7 |
-| variantSums | 14 |
+| variantPrograms | 1 |
+| variantSums | 2 |
 | foreignQuoteDemoted | 0 |
 | skippedPathwayFee | 0 |
 | campusDemoted | 0 |
@@ -31,7 +31,7 @@
 
 | Причина | Штук |
 |---|---:|
-| `no-match` | 48 |
+| `fee-audience` | 19 |
 | `match-ambiguous` | 1 |
 
 Подробности: `fees-apply-cases.json`, откат: `fees-apply-backup.json`.
