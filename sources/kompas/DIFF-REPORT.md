@@ -1,6 +1,6 @@
 # КОМПАС — сессия 4: расхождения «каталог vs источник»
 
-**Дата:** 2026-12-06 · сети нет, каталог не тронут (только чтение).
+**Дата:** 2026-12-09 · сети нет, каталог не тронут (только чтение).
 
 ## Сводка
 
@@ -19,10 +19,10 @@
 | Есть у источника, нет в каталоге | 3577 |
 | Цена расходится | 805 |
 | **Валюта расходится** | **2299** |
-| У источника цена есть, в каталоге нет | 229 |
+| У источника цена есть, в каталоге нет | 225 |
 | Кампусы источника, которых нет в карточке | 411 |
 
-Кейсов в панель: **1746** — kompas_no_extract 121, kompas_programs_missing 192, kompas_programs_extra 524, kompas_campus_missing 242, kompas_fee_currency 79, kompas_fee_absent 55, kompas_fee_mismatch 524, kompas_fee_mismatch_rest 8, kompas_source_empty 1.
+Кейсов в панель: **1744** — kompas_no_extract 121, kompas_programs_missing 192, kompas_programs_extra 524, kompas_campus_missing 242, kompas_fee_currency 79, kompas_fee_absent 53, kompas_fee_mismatch 524, kompas_fee_mismatch_rest 8, kompas_source_empty 1.
 
 Потолок поштучных кейсов на вуз — 20; остаток сведён в кейс `kompas_fee_mismatch_rest`, полный список расхождений — в `diff-report.json` (ничего не срезано молча).
 
