@@ -1,13 +1,13 @@
 # Применение цен агрегаторов
 
-Источники: `studygroup`.
+Источники: `cats`.
 
 | Показатель | Значение |
 |---|---:|
-| sources | studygroup |
-| extracts | 31 |
-| linked | 31 |
-| candidates | 155 |
+| sources | cats |
+| extracts | 0 |
+| linked | 0 |
+| candidates | 0 |
 | skippedCurrency | 0 |
 | skippedBucket | 0 |
 | skippedNoMatch | 0 |
@@ -16,12 +16,12 @@
 | skippedPartTime | 0 |
 | matchedByAward | 0 |
 | ambiguousMatch | 0 |
-| programsWritten | 143 |
-| cardsTouched | 31 |
-| overwritten | 139 |
+| programsWritten | 0 |
+| cardsTouched | 0 |
+| overwritten | 0 |
 | ownCurrency | 0 |
-| variantPrograms | 11 |
-| variantSums | 23 |
+| variantPrograms | 0 |
+| variantSums | 0 |
 | foreignQuoteDemoted | 0 |
 | skippedPathwayFee | 0 |
 | campusDemoted | 0 |

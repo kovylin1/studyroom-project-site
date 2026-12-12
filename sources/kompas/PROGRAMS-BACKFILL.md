@@ -1,11 +1,11 @@
 # Добор программ агрегаторов
 
-Источники: `studygroup`.
+Источники: `cats`.
 
 | Показатель | Значение |
 |---|---:|
-| sources | studygroup |
-| rows | 159 |
+| sources | cats |
+| rows | 0 |
 | unmatched | 0 |
 | ambiguous | 0 |
 | levelFromSource | 0 |
